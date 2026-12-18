@@ -1,0 +1,35 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Downloaded files
+/downloads/
+/Downloads/
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+
+# Logs, temporary files, and local metadata
+*.log
+*.tmp
+*.temp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

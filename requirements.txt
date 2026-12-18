@@ -7,6 +7,10 @@ streamlit>=1.68,<2
 # YouTube audio download (no upper cap: update often, YouTube changes frequently)
 yt-dlp[default]>=2026.12.6
 
+# Audio processing
+pydub>=0.25.1,<1
+audioop-lts>=0.3,<1; python_version >= "3.13"
+
 # Transcription
 openai-whisper==20250625
 torch>=2.6
